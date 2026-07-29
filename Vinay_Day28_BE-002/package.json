@@ -1,0 +1,23 @@
+{
+  "name": "vinay_day28_be-002",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+"execution":"node scripts/executionPlan.js",
+"indexes":"node scripts/indexReview.js",
+"backup":"node scripts/verifyBackup.js",
+"transaction":"node scripts/transactionValidation.js",
+"slow":"node scripts/slowQueryAnalysis.js",
+"constraints":"node scripts/constraintValidation.js",
+"benchmark":"node scripts/benchmark.js"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "pg": "^8.22.0"
+  }
+}
